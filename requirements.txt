@@ -1,0 +1,9 @@
+ultralytics==8.3.235
+pycocotools==2.0.11
+opencv-python>=4.10,<5
+reportlab>=4.2,<5
+python-docx>=1.1,<2
+matplotlib>=3.8
+numpy>=1.26
+PyYAML>=6
+Pillow>=10

@@ -1,0 +1,15 @@
+{
+  "hardware": "x86_64",
+  "torch": "2.8.0+cpu",
+  "ultralytics": "8.3.235",
+  "python": "3.12.16",
+  "resolution": 448,
+  "sizes": [
+    240,
+    40,
+    80
+  ],
+  "epochs": 12,
+  "batch": 8,
+  "profile": "cpu"
+}
